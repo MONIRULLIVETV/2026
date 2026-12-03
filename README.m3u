@@ -200,13 +200,11 @@ https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 http://cdn.pishow.tv/live/1478/master.m3u8
 https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
-#EXTINF:-1 tvg-chno="44" tvg-id="1120" tvg-name="Jalsha Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jalsha_Movies.png" group-title="JioTV+ | Bengali",JALSHA.MOVIES.HD.(1)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+#EXTINF:-1 tvg-chno="44" group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="457" tvg-name="Jalsha Movies HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jalsa_Movies_HD.png" group-title="JioTV+ | Bengali",JALSHA.MOVIES.HD
 http://cdn.pishow.tv/live/1335/master.m3u8
 https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
-#EXTINF:-1 tvg-chno="45" group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="457" tvg-name="Jalsha Movies HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jalsa_Movies_HD.png" group-title="JioTV+ | Bengali",JALSHA.MOVIES.(2.0)
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+#EXTINF:-1 tvg-chno="44" tvg-id="1120" tvg-name="Jalsha Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jalsha_Movies.png" group-title="JioTV+ | Bengali",JALSHA.MOVIES.2.0
 http://cdn.pishow.tv/live/1069/master.m3u8
 https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
