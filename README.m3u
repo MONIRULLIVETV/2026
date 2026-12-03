@@ -193,10 +193,27 @@ https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
 https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
-#EXTINF:-1 tvg-chno="43" tvg-id="akash ahtt" tvg-logo="https://imgur.com/a/tQRD5sB.png" group-title="Bangla",AKASH.AHTT
-https://cdn.pishow.tv/ott/live/969/master.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=01f7b9f7bf7e425f86d6dfd478390e3f:5fde68100a7856d055038236ffc7c84a
+#EXTINF:-1 tvg-chno="43" tvg-id="194388" tvg-language="Bengali" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sun_Bangla.png" group-title="Bangla",SUN BANGLA
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1478/master.m3u8
 
-#EXTINF:-1 tvg-chno="44" tvg-id="dd-bangla" tvg-logo="https://imgur.com/a/puHFGld.png" group-title="Bangla",DD.BANGLA
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
+#EXTINF:-1 tvg-chno="44" tvg-id="1120" tvg-name="Jalsha Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jalsha_Movies.png" group-title="JioTV+ | Bengali",JALSHA MOVIES
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1069/master.m3u8
+
+#EXTINF:-1 tvg-chno="45" group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="457" tvg-name="Jalsha Movies HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jalsa_Movies_HD.png" group-title="JioTV+ | Bengali",JALSHA MOVIES HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1335/master.m3u8
+
+#EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-chno="46" tvg-id="1657" tvg-name="Colors Bangla Cinema" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Bangla_Cinema.png" group-title="JioTV+ | Bengali",Colors Bangla Cinema
+http://103.17.193.159:5001/live/1657.m3u8
+#https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8
+http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sboxcast
+
+#EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-chno="47" tvg-id="3476" tvg-name="Zee Bangla Sonar" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBanglaSonar.png" group-title="JioTV+ | Unknown",Zee Bangla Sonar
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1537/master.m3u8
+https://playlist.nocablenetwork.workers.dev/stream/66.ts
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/ColorsHD.m3u8
